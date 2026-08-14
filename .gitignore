@@ -1,0 +1,27 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments & virtualenvs
+.venv/
+venv/
+ENV/
+env/
+
+# Output files & processed data
+output_test_data.xlsx
+*.xlsx
+da_xu_ly/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
