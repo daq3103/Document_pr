@@ -19,6 +19,7 @@ env/
 output_test_data.xlsx
 *.xlsx
 da_xu_ly/
+da_xu_ly*/
 
 # IDE & Editor files
 .vscode/
